@@ -1,0 +1,716 @@
+      <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Granja Interactiva Grecia - Experiencia Virtual</title>
+  <meta name="description" content="Explora la Granja Interactiva Grecia de forma inmersiva. Conoce nuestros animales en 3D, recorre el mapa interactivo y disfruta de una experiencia educativa única.">
+  <link rel="icon" href="Logo.ico">
+  <link rel="stylesheet" href="Styles.css">
+  <link rel="stylesheet" href="vr.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- A-Frame for VR/3D -->
+  <script src="https://aframe.io/releases/1.7.1/aframe.min.js"></script>
+  <!-- Componentes adicionales para animaciones y orientación -->
+  <script src="https://unpkg.com/aframe-look-at-component@0.8.0/dist/aframe-look-at-component.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/donmccurdy/aframe-extras@v6.1.1/dist/aframe-extras.min.js"></script>
+</head>
+<body>
+
+<!-- BARRA FLOTANTE REDES -->
+<div class="redes-flotante">
+  <a href="https://wa.me/573176655858?text=Hola%20quiero%20más%20información" target="_blank" aria-label="WhatsApp" data-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  <a href="#" aria-label="Facebook" data-label="Facebook">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+  <a href="#" aria-label="Instagram" data-label="Instagram">
+    <i class="fab fa-instagram"></i>
+  </a>
+  <a href="#" aria-label="YouTube" data-label="YouTube">
+    <i class="fab fa-youtube"></i>
+  </a>
+</div>
+
+<!-- HEADER -->
+<header id="main-header">
+  <div class="logo-nombre">
+    <a href="index.html"><img src="logo.png" alt="Logo Granja Grecia"></a>
+    <h1>Granja Grecia</h1>
+  </div>
+
+  <button class="hamburger" id="hamburger" aria-label="Menú">
+    <span></span><span></span><span></span>
+  </button>
+
+  <nav id="main-nav">
+    <ul class="menu">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="Nosotros.html">Nosotros</a></li>
+      <li class="submenu" id="submenu-servicios">
+        <a href="#">Servicios &#9662;</a>
+        <ul class="dropdown">
+          <li><a href="Gastronomia.html">Gastronomía</a></li>
+          <li><a href="Atractivos.html">Atractivos</a></li>
+          <li><a href="Pasadias.html">Pasadías</a></li>
+        </ul>
+      </li>
+      <li><a href="Contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ═══════════════════════════════════════
+     HERO SECTION
+═══════════════════════════════════════ -->
+<section class="vr-hero">
+  <video class="hero-video" autoplay muted loop playsinline>
+    <source src="Imagenes/Sheep_licking_camera_202604111006.mp4" type="video/mp4">
+  </video>
+  <div class="hero-overlay"></div>
+  <div class="vr-hero-overlay">
+    <div class="vr-hero-badge">EXPERIENCIA VIRTUAL</div>
+    <h2>Explora la Granja<br><em>como nunca antes</em></h2>
+    <p>
+      Sumérgete en una experiencia digital única: observa nuestros animales en 3D,
+      recorre el mapa interactivo y descubre los sonidos de la naturaleza.
+    </p>
+    <div class="vr-hero-actions">
+      <a href="#animales-3d" class="btn">🐄 Conoce los animales</a>
+      <a href="#mapa-granja" class="btn btn-outline" style="color: var(--cream);">🗺️ Ver mapa</a>
+    </div>
+  </div>
+  <!-- Scroll indicator -->
+  <div class="vr-scroll-indicator">
+    <span>Desliza para explorar</span>
+    <div class="vr-scroll-line"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     INTRO SECTION
+═══════════════════════════════════════ -->
+<section class="vr-intro" data-aos="fade-up">
+  <div class="ornament"><span>&#10022;</span></div>
+  <h2 class="seccion-titulo">Una granja para explorar de manera interactiva</h2>
+  <p class="seccion-subtitulo">
+    Tecnología, educación y naturaleza se unen para ofrecerte una experiencia inmersiva
+    desde cualquier dispositivo.
+  </p>
+
+  <div class="vr-features-grid">
+    <div class="vr-feature-card" data-aos="fade-up" data-aos-delay="0">
+      <div class="vr-feature-icon">🎮</div>
+      <h3>Modelos 3D</h3>
+      <p>Toca, gira y explora cada animal de la granja en 3D interactivo.</p>
+    </div>
+    <div class="vr-feature-card" data-aos="fade-up" data-aos-delay="100">
+      <div class="vr-feature-icon">📍</div>
+      <h3>Mapa Interactivo</h3>
+      <p>Descubre cada rincón de la granja tocando los puntos de interés.</p>
+    </div>
+    <div class="vr-feature-card" data-aos="fade-up" data-aos-delay="200">
+      <div class="vr-feature-icon">🎧</div>
+      <h3>Audioguías</h3>
+      <p>Escucha los sonidos reales de los animales y aprende sobre ellos.</p>
+    </div>
+    <div class="vr-feature-card" data-aos="fade-up" data-aos-delay="300">
+      <div class="vr-feature-icon">📱</div>
+      <h3>Desde tu celular</h3>
+      <p>Todo funciona desde tu navegador, sin necesidad de instalar nada.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     GRANJA VIRTUAL 3D — A-FRAME
+═══════════════════════════════════════ -->
+<section class="animales-3d-section" id="animales-3d">
+  <div class="ornament" data-aos="fade-up"><span>&#10022;</span></div>
+  <h2 class="seccion-titulo" data-aos="fade-up">🐾 Granja Virtual 3D</h2>
+  <p class="seccion-subtitulo" data-aos="fade-up">
+    Explora nuestra granja en 3D. Arrastra para mirar alrededor, camina entre los animales
+    y vive la experiencia como si estuvieras aquí. <strong>¿Tienes gafas VR?</strong> Toca el ícono 🥽 para entrar en modo inmersivo.
+  </p>
+
+  <!-- A-Frame Scene -->
+  <div class="aframe-container" data-aos="zoom-in">
+    <!-- Carga diferida (asíncrona) para evitar bloqueos del loading screen -->
+    <a-scene
+      embedded
+      vr-mode-ui="enabled: true"
+      renderer="antialias: true; colorManagement: true;"
+      style="width: 100%; height: 550px; border-radius: 24px; overflow: hidden;">
+
+      <!-- ══ ENTORNO LUMINOSO Y OPTIMIZADO ══ -->
+      <a-sky color="#B3E5FC"></a-sky> <!-- Cielo azul claro -->
+      <a-light type="ambient" color="#FFFFFF" intensity="0.85"></a-light>
+      <a-light type="directional" color="#FFF9C4" intensity="0.6" position="-1 4 2"></a-light>
+
+      <!-- Suelo Cilíndrico (Más seguro y realista que un plano infinito) -->
+      <a-cylinder radius="50" height="0.1" position="0 -0.05 0" color="#558B2F" segments-radial="64" material="roughness: 1;"></a-cylinder>
+
+      <!-- Nubes -->
+      <a-entity position="0 15 -30">
+        <a-sphere color="#FFFFFF" radius="4" position="-15 2 5" opacity="0.9"></a-sphere>
+        <a-sphere color="#FFFFFF" radius="3.5" position="-10 4 3" opacity="0.9"></a-sphere>
+        <a-sphere color="#FFFFFF" radius="5" position="15 0 2" opacity="0.9"></a-sphere>
+        <a-sphere color="#FFFFFF" radius="3" position="20 1 4" opacity="0.9"></a-sphere>
+      </a-entity>
+
+      <!-- ══ CÁMARA BÁSICA (Asegura la carga móvil sin bloqueos) ══ -->
+      <a-entity id="rig" position="0 1.6 8">
+        <a-camera look-controls="pointerLockEnabled: false" wasd-controls="acceleration: 20"></a-camera>
+      </a-entity>
+
+      <!-- ══ LA GRANJA (FONDO DE LA ESCENA) ══ -->
+      <a-entity position="0 0 -6">
+        <!-- Base del granero -->
+        <a-box position="0 2.5 0" width="10" height="5" depth="8" color="#8D6E63" material="roughness: 0.9"></a-box>
+        <!-- Techo a dos aguas -->
+        <a-entity position="0 5 0">
+           <!-- Mitad izquierda del techo -->
+           <a-box position="-2.5 1.25 0" width="6" height="0.4" depth="8.5" color="#5D4037" rotation="0 0 30"></a-box>
+           <!-- Mitad derecha del techo -->
+           <a-box position="2.5 1.25 0" width="6" height="0.4" depth="8.5" color="#5D4037" rotation="0 0 -30"></a-box>
+           <!-- Triángulo frontal -->
+           <a-triangle vertex-a="0 2.5 4.01" vertex-b="-5 0 4.01" vertex-c="5 0 4.01" color="#8D6E63"></a-triangle>
+        </a-entity>
+        
+        <!-- Detalles Refinados -->
+        <!-- Gran Puerta -->
+        <a-box position="0 1.5 4.05" width="3" height="3" depth="0.1" color="#3E2723"></a-box>
+        <a-box position="0 3 4.1" width="3.2" height="0.2" depth="0.2" color="#795548"></a-box>
+        <!-- Ventanas de Granero -->
+        <a-box position="0 4 4.05" width="1.2" height="1.2" depth="0.1" color="#424242"></a-box>
+        <a-box position="-3 2.5 4.05" width="1" height="1" depth="0.1" color="#81D4FA" opacity="0.6"></a-box>
+        <a-box position="3 2.5 4.05" width="1" height="1" depth="0.1" color="#81D4FA" opacity="0.6"></a-box>
+        
+        <!-- Árboles al lado del granero -->
+        <a-entity position="-8 0 2">
+          <a-cylinder radius="0.3" height="3" position="0 1.5 0" color="#5D4037"></a-cylinder>
+          <a-sphere radius="2.5" position="0 4 0" color="#388E3C"></a-sphere>
+          <a-sphere radius="2" position="1 3.5 1" color="#2E7D32"></a-sphere>
+        </a-entity>
+        <a-entity position="8 0 0">
+          <a-cylinder radius="0.25" height="4" position="0 2 0" color="#5D4037"></a-cylinder>
+          <a-sphere radius="3" position="0 4.5 0" color="#43A047"></a-sphere>
+        </a-entity>
+
+        <!-- Trigo / Pasto Alto -->
+        <a-cone radius-bottom="0.5" height="1" position="-4 0.5 5" color="#FBC02D"></a-cone>
+        <a-cone radius-bottom="0.5" height="1" position="-5 0.5 4" color="#FDF08B"></a-cone>
+      </a-entity>
+
+      <!-- ══ LETRERO DE BIENVENIDA FLOTANTE ══ -->
+      <a-entity position="0 0 4">
+        <!-- Postes -->
+        <a-cylinder radius="0.1" height="2" position="-2 1 0" color="#4E342E"></a-cylinder>
+        <a-cylinder radius="0.1" height="2" position="2 1 0" color="#4E342E"></a-cylinder>
+        <!-- Tablero Principal -->
+        <a-plane color="#1a3d1f" width="4.8" height="1.2" position="0 2 0" material="side: double; transparent: true; opacity: 0.95">
+          <a-text value="BIENVENIDOS A" align="center" color="#ffffff" width="4" position="0 0.3 0.05"></a-text>
+          <a-text value="GRANJA GRECIA" align="center" color="#FFCA28" width="8" font="https://cdn.aframe.io/fonts/Exo2Bold.fnt" position="0 -0.1 0.05"></a-text>
+        </a-plane>
+      </a-entity>
+
+      <!-- ══ ANIMALES CARGADOS ASÍNCRONAMENTE ══ -->
+      <!-- Las URLs se inyectan directo sin a-assets para evitar bloqueos. -->
+
+      <!-- 🐄 VACA (Low Poly Nativa) -->
+      <a-entity position="-6 0 1">
+        <!-- Figura de la Vaca -->
+        <a-entity position="0 1.2 0" scale="0.8 0.8 0.8" rotation="0 60 0">
+          <a-box width="1" height="0.8" depth="1.5" color="#FFF" position="0 0.4 0"></a-box>
+          <a-box width="0.41" height="0.4" depth="0.3" color="#333" position="0.3 0.6 0.2"></a-box>
+          <a-box width="0.3" height="0.51" depth="0.4" color="#333" position="-0.36 0.3 -0.4"></a-box>
+          <a-box width="0.5" height="0.6" depth="0.6" color="#FFF" position="0 0.8 0.9"></a-box>
+          <a-box width="0.4" height="0.3" depth="0.2" color="#FFB6C1" position="0 0.65 1.21"></a-box>
+          <a-box width="0.2" height="0.8" depth="0.2" color="#333" position="-0.4 -0.4 0.6"></a-box>
+          <a-box width="0.2" height="0.8" depth="0.2" color="#333" position="0.4 -0.4 0.6"></a-box>
+          <a-box width="0.2" height="0.8" depth="0.2" color="#333" position="-0.4 -0.4 -0.6"></a-box>
+          <a-box width="0.2" height="0.8" depth="0.2" color="#333" position="0.4 -0.4 -0.6"></a-box>
+        </a-entity>
+        <!-- Cerco -->
+        <a-box color="#8D6E63" width="4" height="0.1" depth="0.2" position="0 0.5 2"></a-box>
+        <!-- Etiqueta -->
+        <a-entity position="0 3.2 0" look-at="#rig">
+          <a-plane color="#8D6E63" width="2" height="0.8" opacity="0.8"></a-plane>
+          <a-text value="VACA" align="center" color="#FFF" width="6" position="0 0.1 0.05" font="https://cdn.aframe.io/fonts/Exo2Bold.fnt"></a-text>
+          <a-text value="🐄" position="0 -0.4 0.05" align="center" width="8"></a-text>
+        </a-entity>
+      </a-entity>
+
+      <!-- 🐑 OVEJA (Low Poly Nativa) -->
+      <a-entity position="6 0 1">
+        <!-- Figura de la Oveja -->
+        <a-entity position="0 0.6 0" scale="0.9 0.9 0.9" rotation="0 -40 0">
+          <a-sphere radius="0.6" color="#F5F5F5" position="0 0.4 0" material="roughness: 1"></a-sphere>
+          <a-sphere radius="0.5" color="#F5F5F5" position="0.3 0.5 0.2" material="roughness: 1"></a-sphere>
+          <a-sphere radius="0.4" color="#F5F5F5" position="-0.3 0.3 -0.2" material="roughness: 1"></a-sphere>
+          <a-box width="0.4" height="0.4" depth="0.5" color="#1A1A1A" position="0 0.6 0.6"></a-box>
+          <a-cylinder radius="0.08" height="0.6" color="#1A1A1A" position="-0.3 -0.1 0.3"></a-cylinder>
+          <a-cylinder radius="0.08" height="0.6" color="#1A1A1A" position="0.3 -0.1 0.3"></a-cylinder>
+          <a-cylinder radius="0.08" height="0.6" color="#1A1A1A" position="-0.3 -0.1 -0.3"></a-cylinder>
+          <a-cylinder radius="0.08" height="0.6" color="#1A1A1A" position="0.3 -0.1 -0.3"></a-cylinder>
+        </a-entity>
+        <a-box color="#8D6E63" width="4" height="0.1" depth="0.2" position="0 0.5 2"></a-box>
+        <a-entity position="0 2.5 0" look-at="#rig">
+          <a-plane color="#8D6E63" width="2" height="0.8" opacity="0.8"></a-plane>
+          <a-text value="OVEJA" align="center" color="#FFF" width="6" position="0 0.1 0.05" font="https://cdn.aframe.io/fonts/Exo2Bold.fnt"></a-text>
+          <a-text value="🐑" position="0 -0.4 0.05" align="center" width="8"></a-text>
+        </a-entity>
+      </a-entity>
+
+      <!-- 🐎 CABALLO (Low Poly Nativa) -->
+      <a-entity position="-4 0 -3">
+        <!-- Figura del Caballo -->
+        <a-entity position="0 1 0" scale="0.9 0.9 0.9" rotation="0 25 0">
+          <a-box width="0.8" height="0.8" depth="1.6" color="#8B4513" position="0 0.6 0"></a-box>
+          <a-box width="0.4" height="0.8" depth="0.5" color="#8B4513" position="0 1.2 0.7" rotation="-20 0 0"></a-box>
+          <a-box width="0.4" height="0.4" depth="0.8" color="#8B4513" position="0 1.6 1.1" rotation="10 0 0"></a-box>
+          <a-box width="0.1" height="0.6" depth="0.2" color="#3E2723" position="0 0.5 -0.9" rotation="15 0 0"></a-box>
+          <a-box width="0.2" height="1" depth="0.2" color="#5C4033" position="-0.3 0.1 0.7"></a-box>
+          <a-box width="0.2" height="1" depth="0.2" color="#5C4033" position="0.3 0.1 0.7"></a-box>
+          <a-box width="0.2" height="1" depth="0.2" color="#5C4033" position="-0.3 0.1 -0.7"></a-box>
+          <a-box width="0.2" height="1" depth="0.2" color="#5C4033" position="0.3 0.1 -0.7"></a-box>
+        </a-entity>
+        <a-entity position="0 3.8 0" look-at="#rig">
+          <a-plane color="#8D6E63" width="2.4" height="0.8" opacity="0.8"></a-plane>
+          <a-text value="CABALLO" align="center" color="#FFF" width="6" position="0 0.1 0.05" font="https://cdn.aframe.io/fonts/Exo2Bold.fnt"></a-text>
+          <a-text value="🐎" position="0 -0.4 0.05" align="center" width="8"></a-text>
+        </a-entity>
+      </a-entity>
+
+      <!-- 🐓 GALLINA (Low Poly Nativa) -->
+      <a-entity position="4 0 -2">
+        <!-- Figura de la Gallina -->
+        <a-entity position="0 0.3 0" scale="1.5 1.5 1.5" rotation="0 -30 0">
+          <a-sphere radius="0.3" color="#FFF" position="0 0.3 0" scale="1 0.8 1.2"></a-sphere>
+          <a-sphere radius="0.15" color="#FFF" position="0 0.6 0.3"></a-sphere>
+          <a-box width="0.05" height="0.1" depth="0.1" color="#FF0000" position="0 0.75 0.3"></a-box>
+          <a-cone radius-bottom="0.05" height="0.15" color="#FFA500" position="0 0.6 0.45" rotation="-90 0 0"></a-cone>
+          <a-cylinder radius="0.02" height="0.3" color="#FFA500" position="-0.1 0.15 0"></a-cylinder>
+          <a-cylinder radius="0.02" height="0.3" color="#FFA500" position="0.1 0.15 0"></a-cylinder>
+        </a-entity>
+        <a-entity position="0 2.2 0" look-at="#rig">
+          <a-plane color="#8D6E63" width="2.2" height="0.8" opacity="0.8"></a-plane>
+          <a-text value="GALLINA" align="center" color="#FFF" width="6" position="0 0.1 0.05" font="https://cdn.aframe.io/fonts/Exo2Bold.fnt"></a-text>
+          <a-text value="🐓" position="0 -0.4 0.05" align="center" width="8"></a-text>
+        </a-entity>
+      </a-entity>
+
+
+    </a-scene>
+  </div>
+
+  <p class="viewer-hint" data-aos="fade-up">
+    <i class="fas fa-arrows-alt"></i> Arrastra para mirar · WASD para caminar · 🥽 para VR
+  </p>
+
+</section>
+
+
+
+
+<!-- ═══════════════════════════════════════
+     INTERACTIVE FARM MAP
+═══════════════════════════════════════ -->
+<section class="mapa-section" id="mapa-granja">
+  <div class="ornament" data-aos="fade-up"><span>&#10022;</span></div>
+  <h2 class="seccion-titulo" data-aos="fade-up">🗺️ Mapa Interactivo de la Granja</h2>
+  <p class="seccion-subtitulo" data-aos="fade-up">
+    Descubre cada zona de la granja. Toca los puntos brillantes para ver más información.
+  </p>
+
+  <div class="mapa-container" data-aos="zoom-in">
+    <div class="mapa-visual">
+      <img src="Imagenes/pexels-pixabay-235725.jpg" alt="Vista aérea de la granja" class="mapa-bg">
+      
+      <!-- Hotspots -->
+      <button class="mapa-hotspot" style="top: 25%; left: 30%;" data-zone="corrales">
+        <span class="hotspot-pulse"></span>
+        <span class="hotspot-dot">🐄</span>
+      </button>
+      <button class="mapa-hotspot" style="top: 45%; left: 65%;" data-zone="huerta">
+        <span class="hotspot-pulse"></span>
+        <span class="hotspot-dot">🌿</span>
+      </button>
+      <button class="mapa-hotspot" style="top: 70%; left: 40%;" data-zone="lago">
+        <span class="hotspot-pulse"></span>
+        <span class="hotspot-dot">🐟</span>
+      </button>
+      <button class="mapa-hotspot" style="top: 20%; left: 70%;" data-zone="cabalgata">
+        <span class="hotspot-pulse"></span>
+        <span class="hotspot-dot">🐎</span>
+      </button>
+      <button class="mapa-hotspot" style="top: 60%; left: 20%;" data-zone="cocina">
+        <span class="hotspot-pulse"></span>
+        <span class="hotspot-dot">🍳</span>
+      </button>
+    </div>
+
+    <!-- Info Panel -->
+    <div class="mapa-info-panel" id="mapa-info">
+      <div class="mapa-info-header">
+        <h3 id="mapa-zone-title">👆 Toca un punto del mapa</h3>
+        <button class="mapa-close-btn" id="mapa-close" style="display:none;">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <p id="mapa-zone-desc">Explora las diferentes zonas de la Granja Interactiva Grecia tocando los puntos brillantes en el mapa.</p>
+      <div class="mapa-zone-tags" id="mapa-zone-tags"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     TOUR VISUAL - GALLERY
+═══════════════════════════════════════ -->
+<section class="tour-section">
+  <div class="ornament" data-aos="fade-up"><span>&#10022;</span></div>
+  <h2 class="titulo" data-aos="fade-up">🌾 Recorrido Visual</h2>
+  <p class="tour-texto" data-aos="fade-up">
+    Explora visualmente algunos de los principales espacios de la Granja Interactiva Grecia.
+  </p>
+
+  <div class="tour-grid">
+    <div class="tour-card" data-aos="fade-up">
+      <video autoplay muted loop playsinline>
+        <source src="Imagenes/Sheep_licking_camera_202604111006.mp4" type="video/mp4">
+      </video>
+      <div class="tour-overlay">
+        <h3>🐑 Zona de animales</h3>
+        <p>Conoce el entorno donde habitan y se desarrollan los animales de la granja.</p>
+      </div>
+    </div>
+
+    <div class="tour-card" data-aos="fade-up" data-aos-delay="100">
+      <img src="Imagenes/forest-2942477_1920.jpg" alt="Entorno natural" loading="lazy">
+      <div class="tour-overlay">
+        <h3>🌿 Entorno natural</h3>
+        <p>Espacios rurales pensados para la conexión con la naturaleza y el aprendizaje.</p>
+      </div>
+    </div>
+
+    <div class="tour-card" data-aos="fade-up" data-aos-delay="200">
+      <img src="Imagenes/horse-2572051_1280.jpg" alt="Cabalgatas" loading="lazy">
+      <div class="tour-overlay">
+        <h3>🐎 Cabalgatas guiadas</h3>
+        <p>Recorre senderos ecológicos a caballo y conecta con la tradición campesina.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     NATURE AUDIO SECTION
+═══════════════════════════════════════ -->
+<section class="audio-section" id="audioguias">
+  <div class="ornament" data-aos="fade-up"><span style="color: var(--gold);">&#10022;</span></div>
+  <h2 class="seccion-titulo" data-aos="fade-up" style="color: var(--cream);">🔊 Sonidos de la Granja</h2>
+  <p class="seccion-subtitulo" data-aos="fade-up" style="color: rgba(245,240,232,0.7);">
+    Cierra los ojos y escucha. Cada animal tiene una voz que contar.
+  </p>
+
+  <div class="audio-grid">
+    <div class="audio-card" data-aos="fade-up">
+      <div class="audio-card-emoji">🐄</div>
+      <h4>La Vaca</h4>
+      <p>Su mugido profundo es inconfundible en las mañanas de la granja.</p>
+      <button class="audio-play-btn" data-sound="cow">
+        <i class="fas fa-play"></i>
+        <span>Reproducir</span>
+      </button>
+      <div class="audio-wave">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+
+    <div class="audio-card" data-aos="fade-up" data-aos-delay="100">
+      <div class="audio-card-emoji">🐑</div>
+      <h4>La Oveja</h4>
+      <p>Un balido suave que transmite calma y ternura en el campo.</p>
+      <button class="audio-play-btn" data-sound="sheep">
+        <i class="fas fa-play"></i>
+        <span>Reproducir</span>
+      </button>
+      <div class="audio-wave">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+
+    <div class="audio-card" data-aos="fade-up" data-aos-delay="200">
+      <div class="audio-card-emoji">🐎</div>
+      <h4>El Caballo</h4>
+      <p>El relincho potente del caballo resuena por los senderos de la granja.</p>
+      <button class="audio-play-btn" data-sound="horse">
+        <i class="fas fa-play"></i>
+        <span>Reproducir</span>
+      </button>
+      <div class="audio-wave">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+
+    <div class="audio-card" data-aos="fade-up" data-aos-delay="300">
+      <div class="audio-card-emoji">🐓</div>
+      <h4>La Gallina</h4>
+      <p>El canto del gallo y el cacareo anuncian el inicio del día.</p>
+      <button class="audio-play-btn" data-sound="chicken">
+        <i class="fas fa-play"></i>
+        <span>Reproducir</span>
+      </button>
+      <div class="audio-wave">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     QR SECTION
+═══════════════════════════════════════ -->
+<section class="qr-modern-section" id="zona-qr">
+  <div class="ornament" data-aos="fade-up"><span>&#10022;</span></div>
+  <h2 class="seccion-titulo" data-aos="fade-up">📱 Lleva la Experiencia Contigo</h2>
+  <p class="seccion-subtitulo" data-aos="fade-up">
+    Escanea el código QR con tu celular para conocer a nuestra
+    mascota.
+  </p>
+
+  <div class="qr-card" data-aos="zoom-in">
+    <div class="qr-glow"></div>
+    <img src="Imagenes/https___mywebar.com_p_Project_1_c9yxlhw1xs-at-mywebar.com.png" alt="Código QR de la experiencia" class="qr-img">
+    <h3>🌿 Granja Interactiva Grecia</h3>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="vr-cta" data-aos="fade-up">
+  <h2>¿Listo para vivir la experiencia real?</h2>
+  <p>Nada se compara con sentir la brisa, tocar los animales y respirar el aire puro del campo colombiano.</p>
+  <div class="vr-cta-actions">
+    <a href="Reserva.html" class="btn">Reservar ahora</a>
+    <a href="index.html" class="btn btn-outline" style="color: var(--cream);">← Volver al inicio</a>
+  </div>
+</section>
+
+<!-- BOTÓN SCROLL TO TOP -->
+<button class="scroll-top" id="scroll-top" aria-label="Volver arriba">&#8679;</button>
+
+<!-- BOTÓN WHATSAPP FLOTANTE -->
+<a href="https://wa.me/573176655858" class="whatsapp" aria-label="Escríbenos por WhatsApp">
+  <i class="fab fa-whatsapp"></i> <span class="whatsapp-text">Escríbenos</span>
+</a>
+
+<!-- FOOTER -->
+<footer class="pie">
+  <div class="pie-grid">
+    <div class="pie-brand">
+      <div class="logo-nombre" style="margin-bottom:14px;">
+        <img src="logo.png" alt="Logo" style="height:44px; filter: brightness(0) invert(1) opacity(0.8);">
+        <h1 style="color: var(--cream); font-size:1rem;">Granja Grecia</h1>
+      </div>
+      <p>Una granja interactiva en el corazón de Colombia, donde la naturaleza, los animales y la cultura campesina crean recuerdos únicos.</p>
+    </div>
+
+    <div class="pie-col">
+      <h4>Navegación</h4>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="Nosotros.html">Nosotros</a></li>
+        <li><a href="Gastronomia.html">Gastronomía</a></li>
+        <li><a href="Atractivos.html">Atractivos</a></li>
+        <li><a href="Pasadias.html">Pasadías</a></li>
+        <li><a href="Contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+
+    <div class="pie-col">
+      <h4>Contáctanos</h4>
+      <p>📞 +57 317 665 5858</p>
+      <p>📍 Colombia</p>
+      <p>🕐 Sáb–Dom: 9:00 am – 5:00 pm</p>
+      <br>
+      <a href="Reserva.html" class="btn" style="font-size:0.8rem; padding:10px 24px;">Reservar ahora</a>
+    </div>
+  </div>
+
+  <div class="pie-bottom">
+    &copy; 2025 Granja Interactiva Grecia &mdash; Todos los derechos reservados
+  </div>
+</footer>
+
+<!-- SCRIPTS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 700, once: true, offset: 60 });
+
+  // ── Header scroll ──
+  const header = document.getElementById('main-header');
+  const scrollTopBtn = document.getElementById('scroll-top');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+    scrollTopBtn.classList.toggle('visible', window.scrollY > 400);
+  });
+
+  scrollTopBtn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // ── Hamburger ──
+  const hamburger = document.getElementById('hamburger');
+  const nav = document.getElementById('main-nav');
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('open');
+    nav.classList.toggle('open');
+  });
+
+  // ── Submenu mobile ──
+  const submenuItem = document.getElementById('submenu-servicios');
+  submenuItem.querySelector('a').addEventListener('click', (e) => {
+    if (window.innerWidth <= 768) {
+      e.preventDefault();
+      submenuItem.classList.toggle('open');
+    }
+  });
+
+
+
+  // ═══════════════════════════════════════
+  // AUDIO — Archivos locales reales
+  // ═══════════════════════════════════════
+  const audioFiles = {
+    cow: new Audio('Imagenes/cow.mp3'),
+    sheep: new Audio('Imagenes/sheep.mp3'),
+    horse: new Audio('Imagenes/horse.mp3'),
+    chicken: new Audio('Imagenes/chicken.mp3')
+  };
+
+  let currentAudio = null;
+  let currentBtn = null;
+  let currentCard = null;
+
+  function resetUI() {
+    if (currentBtn) {
+      currentBtn.querySelector('i').className = 'fas fa-play';
+      const lbl = currentBtn.querySelector('span');
+      if (lbl) lbl.textContent = currentBtn.classList.contains('audio-btn') ? 'Escuchar' : 'Reproducir';
+    }
+    if (currentCard) currentCard.classList.remove('playing');
+    currentAudio = null;
+    currentBtn = null;
+    currentCard = null;
+  }
+
+  document.querySelectorAll('.audio-play-btn, .audio-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const soundId = btn.dataset.sound;
+      const audio = audioFiles[soundId];
+      if (!audio) return;
+
+      const card = btn.closest('.audio-card');
+      const icon = btn.querySelector('i');
+      const label = btn.querySelector('span');
+
+      // Si es el mismo sonido y está sonando → pausar
+      if (currentAudio === audio && !audio.paused) {
+        audio.pause();
+        audio.currentTime = 0;
+        resetUI();
+        return;
+      }
+
+      // Detener cualquier otro sonido
+      if (currentAudio && currentAudio !== audio) {
+        currentAudio.pause();
+        currentAudio.currentTime = 0;
+        resetUI();
+      }
+
+      // Reproducir
+      audio.currentTime = 0;
+      audio.play();
+      icon.className = 'fas fa-pause';
+      if (label) label.textContent = 'Pausar';
+      if (card) card.classList.add('playing');
+
+      currentAudio = audio;
+      currentBtn = btn;
+      currentCard = card;
+
+      audio.onended = () => resetUI();
+    });
+  });
+
+  // ═══════════════════════════════════════
+  // INTERACTIVE MAP
+  // ═══════════════════════════════════════
+  const zonesData = {
+    corrales: {
+      title: '🐄 Corrales de Animales',
+      desc: 'Aquí viven nuestras vacas, ovejas y otros animales de la granja. Los visitantes pueden interactuar directamente con ellos, alimentarlos y aprender sobre su cuidado diario.',
+      tags: ['Interacción directa', 'Alimentación', 'Educativo']
+    },
+    huerta: {
+      title: '🌿 Huerta Orgánica',
+      desc: 'Nuestra huerta produce verduras y hierbas frescas sin químicos. Los visitantes pueden cosechar sus propios alimentos y aprender técnicas de agricultura sostenible.',
+      tags: ['Cosecha', 'Orgánico', 'Sostenible']
+    },
+    lago: {
+      title: '🐟 Lago de Pesca',
+      desc: 'Un lago sereno rodeado de naturaleza donde puedes practicar pesca deportiva, disfrutar de un picnic familiar o simplemente relajarte con el sonido del agua.',
+      tags: ['Pesca', 'Descanso', 'Picnic']
+    },
+    cabalgata: {
+      title: '🐎 Sendero de Cabalgata',
+      desc: 'Recorre los hermosos senderos de la granja a caballo. Nuestros guías expertos te acompañarán por rutas seguras rodeadas de paisajes naturales impresionantes.',
+      tags: ['Cabalgata guiada', 'Naturaleza', 'Aventura']
+    },
+    cocina: {
+      title: '🍳 Cocina Campesina',
+      desc: 'Degusta platos típicos preparados con ingredientes frescos de la granja. Desde arepas hasta sancocho, cada receta tiene el sabor auténtico del campo colombiano.',
+      tags: ['Gastronomía', 'Tradicional', 'Ingredientes frescos']
+    }
+  };
+
+  document.querySelectorAll('.mapa-hotspot').forEach(spot => {
+    spot.addEventListener('click', () => {
+      const zone = spot.dataset.zone;
+      const data = zonesData[zone];
+
+      document.getElementById('mapa-zone-title').textContent = data.title;
+      document.getElementById('mapa-zone-desc').textContent = data.desc;
+      document.getElementById('mapa-close').style.display = 'flex';
+
+      const tagsContainer = document.getElementById('mapa-zone-tags');
+      tagsContainer.innerHTML = data.tags.map(tag => `<span class="zone-tag">${tag}</span>`).join('');
+
+      // Highlight active hotspot
+      document.querySelectorAll('.mapa-hotspot').forEach(s => s.classList.remove('active'));
+      spot.classList.add('active');
+
+      // Animate panel
+      const panel = document.getElementById('mapa-info');
+      panel.classList.add('show');
+    });
+  });
+
+  document.getElementById('mapa-close').addEventListener('click', () => {
+    document.querySelectorAll('.mapa-hotspot').forEach(s => s.classList.remove('active'));
+    document.getElementById('mapa-zone-title').textContent = '👆 Toca un punto del mapa';
+    document.getElementById('mapa-zone-desc').textContent = 'Explora las diferentes zonas de la Granja Interactiva Grecia tocando los puntos brillantes en el mapa.';
+    document.getElementById('mapa-zone-tags').innerHTML = '';
+    document.getElementById('mapa-close').style.display = 'none';
+  });
+</script>
+
+</body>
+</html>

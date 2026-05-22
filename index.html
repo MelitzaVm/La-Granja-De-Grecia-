@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Granja Interactiva Grecia</title>
+
+  <link rel="icon" href="Logo.ico">
+  <link rel="stylesheet" href="Styles.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- BARRA FLOTANTE REDES -->
+<div class="redes-flotante">
+  <a href="https://wa.me/573176655858?text=Hola%20quiero%20más%20información" target="_blank" aria-label="WhatsApp" data-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  <a href="#" aria-label="Facebook" data-label="Facebook">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+  <a href="#" aria-label="Instagram" data-label="Instagram">
+    <i class="fab fa-instagram"></i>
+  </a>
+  <a href="#" aria-label="YouTube" data-label="YouTube">
+    <i class="fab fa-youtube"></i>
+  </a>
+</div>
+
+<!-- HEADER -->
+<header id="main-header">
+  <div class="logo-nombre">
+    <img src="logo.png" alt="Logo Granja Grecia">
+    <h1>Granja Grecia</h1>
+  </div>
+
+  <button class="hamburger" id="hamburger" aria-label="Menú">
+    <span></span><span></span><span></span>
+  </button>
+
+  <nav id="main-nav">
+    <ul class="menu">
+      <li><a href="index.html" class="active">Inicio</a></li>
+      <li><a href="Nosotros.html">Nosotros</a></li>
+
+      <li class="submenu" id="submenu-servicios">
+        <a href="#">Servicios &#9662;</a>
+        <ul class="dropdown">
+          <li><a href="Gastronomia.html">Gastronomía</a></li>
+          <li><a href="Atractivos.html">Atractivos</a></li>
+          <li><a href="Pasadias.html">Pasadías</a></li>
+        </ul>
+      </li>
+
+      <li><a href="Contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <video class="hero-video" autoplay muted loop playsinline>
+    <source src="Imagenes/Sheep_licking_camera_202604111006.mp4" type="video/mp4">
+  </video>
+  <div class="hero-overlay"></div>
+  <div class="hero-contenido">
+    <h2>Vive la experiencia<br><em>en la naturaleza</em></h2>
+    <p>Comparte momentos únicos en familia, rodeados de naturaleza, animales reales y la calidez del campo colombiano.</p>
+    <a href="Reserva.html" class="btn">Reservar ahora</a>
+    &nbsp;&nbsp;
+    <a href="Pasadias.html" class="btn btn-outline">Ver paquetes</a>
+  </div>
+</section>
+
+<!-- INFO / BENEFICIOS -->
+<section class="info" data-aos="fade-up">
+  <div class="ornament">
+    <span>&#10022;</span>
+  </div>
+  <h2 class="seccion-titulo">¿Por qué visitarnos?</h2>
+  <p class="seccion-subtitulo">Una experiencia auténtica en el corazón del campo colombiano</p>
+
+  <div class="beneficios">
+    <div class="item">
+      <div class="item-icon">🌿</div>
+      <div class="item-text">
+        <strong>Naturaleza viva</strong>
+        <span>Paisajes verdes, aire puro y contacto real con la tierra</span>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-icon">🐄</div>
+      <div class="item-text">
+        <strong>Animales de granja</strong>
+        <span>Interacción directa con vacas, caballos, gallinas y más</span>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-icon">👨‍👩‍👧‍👦</div>
+      <div class="item-text">
+        <strong>Plan familiar</strong>
+        <span>Experiencias pensadas para todas las edades y grupos</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TARJETAS EXPERIENCIAS -->
+<section style="background: var(--cream); padding-top: 20px;">
+  <div class="ornament" data-aos="fade-up">
+    <span>&#10022;</span>
+  </div>
+  <h2 class="titulo" data-aos="fade-up">Descubre nuestras experiencias</h2>
+
+  <div class="tarjetas">
+
+    <div class="tarjeta" style="background-image: url(Imagenes/hen-451984_1280.jpg);" data-aos="fade-up">
+      <div class="tarjeta-ribbon">Destacado</div>
+      <div class="contenido">
+        <h3>Atractivos</h3>
+        <p>Huerta, animales, cabalgatas, pesca y más</p>
+        <a href="Atractivos.html">Ver más</a>
+      </div>
+    </div>
+
+    <div class="tarjeta" style="background-image: url(Imagenes/gastronomy-2360599_1280.jpg);" data-aos="fade-up" data-aos-delay="100">
+      <div class="tarjeta-ribbon">Sabores</div>
+      <div class="contenido">
+        <h3>Gastronomía</h3>
+        <p>Cocina campesina, recetas tradicionales colombianas</p>
+        <a href="Gastronomia.html">Ver más</a>
+      </div>
+    </div>
+
+    <div class="tarjeta" style="background-image: url(Imagenes/summer-2880261_1280.jpg);" data-aos="fade-up" data-aos-delay="200">
+      <div class="tarjeta-ribbon">Paquetes</div>
+      <div class="contenido">
+        <h3>Pasadías</h3>
+        <p>Paquetes completos para un día o fin de semana</p>
+        <a href="Pasadias.html">Ver más</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- VR SECTION -->
+<section class="vr" data-aos="fade-up">
+  <div class="ornament">
+    <span style="color: var(--gold);">&#10022;</span>
+  </div>
+  <h2>Explora la granja en 360°</h2>
+  <p>Vive la experiencia antes de visitarnos con nuestro tour virtual interactivo</p>
+  <a href="vr.html" class="btn">Entrar al tour virtual</a>
+</section>
+
+<!-- GALERÍA MASONRY -->
+<section style="background: var(--cream); padding-top: 70px;">
+  <div class="ornament" data-aos="fade-up">
+    <span>&#10022;</span>
+  </div>
+  <h2 class="titulo" data-aos="fade-up">Galería</h2>
+
+  <div class="galeria">
+    <img src="Imagenes/pexels-pnw-prod-7624851.jpg" alt="Visitantes en la granja" data-aos="zoom-in" loading="lazy" class="galeria-img">
+    <img src="Imagenes/river-2555810_1280.jpg" alt="Río de la granja" data-aos="zoom-in" loading="lazy" class="galeria-img">
+    <img src="Imagenes/wedding-5929947_1280.jpg" alt="Eventos especiales" data-aos="zoom-in" loading="lazy" class="galeria-img">
+    <img src="Imagenes/horse-5133657_1280.jpg" alt="Caballos" data-aos="zoom-in" loading="lazy" class="galeria-img">
+    <img src="Imagenes/stable-4426781_1280.jpg" alt="Establos de la granja" data-aos="zoom-in" loading="lazy" class="galeria-img">
+    <img src="Imagenes/landscape-7284515_1280.jpg" alt="Paisaje campestre" data-aos="zoom-in" loading="lazy" class="galeria-img">
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section class="testimonios">
+  <div class="ornament" data-aos="fade-up">
+    <span>&#10022;</span>
+  </div>
+  <h2 data-aos="fade-up">Lo que dicen nuestros visitantes</h2>
+
+  <div class="tarjetas-testimonio">
+
+    <div class="testimonio" data-aos="fade-up">
+      <p>"Una experiencia inolvidable para los niños. Volvimos con el corazón lleno de naturaleza."</p>
+      <h4>María</h4>
+    </div>
+
+    <div class="testimonio" data-aos="fade-up" data-aos-delay="100">
+      <p>"Hermoso lugar y excelente atención. El almuerzo campesino fue espectacular."</p>
+      <h4>Andrés</h4>
+    </div>
+
+    <div class="testimonio" data-aos="fade-up" data-aos-delay="200">
+      <p>"Perfecto para salidas escolares. Los niños aprendieron muchísimo y se divirtieron."</p>
+      <h4>Laura</h4>
+    </div>
+
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada">
+  <button class="lightbox-close" id="lightbox-close" aria-label="Cerrar">&times;</button>
+  <button class="lightbox-prev" id="lightbox-prev" aria-label="Anterior">&#8592;</button>
+  <img id="lightbox-img" src="" alt="">
+  <button class="lightbox-next" id="lightbox-next" aria-label="Siguiente">&#8594;</button>
+  <p id="lightbox-caption" class="lightbox-caption"></p>
+</div>
+
+<!-- BOTÓN SCROLL TO TOP -->
+<button class="scroll-top" id="scroll-top" aria-label="Volver arriba">&#8679;</button>
+
+<!-- BOTÓN WHATSAPP FLOTANTE -->
+<a href="https://wa.me/573176655858" class="whatsapp" aria-label="Escríbenos por WhatsApp">
+  <i class="fab fa-whatsapp"></i> <span class="whatsapp-text">Escríbenos</span>
+</a>
+
+<!-- FOOTER -->
+<footer class="pie">
+  <div class="pie-grid">
+    <div class="pie-brand">
+      <div class="logo-nombre" style="margin-bottom:14px;">
+        <img src="logo.png" alt="Logo" style="height:44px; filter: brightness(0) invert(1) opacity(0.8);">
+        <h1 style="color: var(--cream); font-size:1rem;">Granja Grecia</h1>
+      </div>
+      <p>Una granja interactiva en el corazón de Colombia, donde la naturaleza, los animales y la cultura campesina crean recuerdos únicos.</p>
+    </div>
+
+    <div class="pie-col">
+      <h4>Navegación</h4>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="Nosotros.html">Nosotros</a></li>
+        <li><a href="Gastronomia.html">Gastronomía</a></li>
+        <li><a href="Atractivos.html">Atractivos</a></li>
+        <li><a href="Pasadias.html">Pasadías</a></li>
+        <li><a href="Contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+
+    <div class="pie-col">
+      <h4>Contáctanos</h4>
+      <p>📞 +57 317 665 5858</p>
+      <p>📍 Colombia</p>
+      <p>🕐 Sáb–Dom: 9:00 am – 5:00 pm</p>
+      <br>
+      <a href="Reserva.html" class="btn" style="font-size:0.8rem; padding:10px 24px;">Reservar ahora</a>
+    </div>
+  </div>
+
+  <div class="pie-bottom">
+    &copy; 2025 Granja Interactiva Grecia &mdash; Todos los derechos reservados
+  </div>
+</footer>
+
+<!-- SCRIPTS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 700, once: true, offset: 60 });
+
+  // Header scroll
+  const header = document.getElementById('main-header');
+  const scrollTopBtn = document.getElementById('scroll-top');
+  window.addEventListener('scroll', () => {
+    const scrolled = window.scrollY > 40;
+    header.classList.toggle('scrolled', scrolled);
+    scrollTopBtn.classList.toggle('visible', window.scrollY > 400);
+  });
+
+  // Scroll to top
+  scrollTopBtn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // Hamburger menu
+  const hamburger = document.getElementById('hamburger');
+  const nav = document.getElementById('main-nav');
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('open');
+    nav.classList.toggle('open');
+  });
+
+  // Submenu mobile
+  const submenuItem = document.getElementById('submenu-servicios');
+  submenuItem.querySelector('a').addEventListener('click', (e) => {
+    if (window.innerWidth <= 768) {
+      e.preventDefault();
+      submenuItem.classList.toggle('open');
+    }
+  });
+
+  // ── LIGHTBOX ────────────────────────────────────────
+  const lightbox     = document.getElementById('lightbox');
+  const lbImg        = document.getElementById('lightbox-img');
+  const lbCaption    = document.getElementById('lightbox-caption');
+  const lbClose      = document.getElementById('lightbox-close');
+  const lbPrev       = document.getElementById('lightbox-prev');
+  const lbNext       = document.getElementById('lightbox-next');
+  const galeriaImgs  = Array.from(document.querySelectorAll('.galeria-img'));
+  let currentIndex   = 0;
+
+  function openLightbox(index) {
+    currentIndex = index;
+    const img = galeriaImgs[index];
+    lbImg.src = img.src;
+    lbCaption.textContent = img.alt;
+    lightbox.classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLightbox() {
+    lightbox.classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  function showNext() {
+    openLightbox((currentIndex + 1) % galeriaImgs.length);
+  }
+
+  function showPrev() {
+    openLightbox((currentIndex - 1 + galeriaImgs.length) % galeriaImgs.length);
+  }
+
+  galeriaImgs.forEach((img, i) => img.addEventListener('click', () => openLightbox(i)));
+  lbClose.addEventListener('click', closeLightbox);
+  lbNext.addEventListener('click', showNext);
+  lbPrev.addEventListener('click', showPrev);
+  lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+
+  document.addEventListener('keydown', (e) => {
+    if (!lightbox.classList.contains('active')) return;
+    if (e.key === 'Escape')      closeLightbox();
+    if (e.key === 'ArrowRight')  showNext();
+    if (e.key === 'ArrowLeft')   showPrev();
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="contacto.css">
+  <link rel="icon" href="Logo.ico">
+  <title>Contacto | Granja Interactiva Grecia</title>
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="main-header">
+  <div class="logo-nombre">
+    <a href="index.html"><img src="logo.png" alt="Logo Granja Grecia"></a>
+    <h1>Granja Interactiva Grecia</h1>
+  </div>
+
+  <button class="hamburger" id="hamburger" aria-label="Menú">
+    <span></span><span></span><span></span>
+  </button>
+
+  <nav id="main-nav">
+    <ul class="menu">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="Nosotros.html">Nosotros</a></li>
+      <li class="submenu" id="submenu-servicios">
+        <a href="#">Servicios &#9662;</a>
+        <ul class="dropdown">
+          <li><a href="Gastronomia.html">Gastronomía</a></li>
+          <li><a href="Atractivos.html">Atractivos</a></li>
+          <li><a href="Pasadias.html">Pasadías</a></li>
+        </ul>
+      </li>
+      <li><a href="Contacto.html" class="active">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- SPLIT LAYOUT -->
+<div class="contacto-split">
+
+  <!-- IMAGEN LATERAL -->
+  <div class="contacto-imagen">
+    <img src="Imagenes/forest-4674703_1280.jpg" alt="Naturaleza en la Granja Grecia">
+    <div class="contacto-imagen-overlay">
+      <div class="gold-line"></div>
+      <h2>Estamos aquí para ti</h2>
+      <p>Escríbenos y te contamos todo sobre nuestras experiencias rurales en el campo colombiano.</p>
+    </div>
+  </div>
+
+  <!-- FORMULARIO -->
+  <div class="contacto-form-panel">
+    <div class="form-inner">
+      <div class="encabezado">Contáctanos</div>
+      <p class="sub-encabezado">Completa el formulario y te responderemos pronto</p>
+
+      <form action="https://formsubmit.co/ your@email.com" method="POST">
+
+        <div class="datos">
+          <input type="text" name="name" id="name" placeholder="Tu nombre" required>
+          <label class="label" for="name">Nombre completo</label>
+        </div>
+
+        <div class="datos">
+          <input type="email" name="email" id="email" placeholder="Tu correo" required>
+          <label class="label" for="email">Correo electrónico</label>
+        </div>
+
+        <div class="datos">
+          <input type="tel" name="number" id="number" placeholder="Tu teléfono" required>
+          <label class="label" for="number">Teléfono</label>
+        </div>
+
+        <div class="datos">
+          <textarea name="mensaje" id="mensaje" maxlength="200" placeholder="Tu mensaje" required></textarea>
+          <label class="label" for="mensaje">Mensaje</label>
+        </div>
+
+        <div class="link">
+          <a href="#">Políticas de privacidad</a>
+          <a href="#">Términos y condiciones</a>
+        </div>
+
+        <button class="submit" type="submit" id="btn-enviar">Enviar mensaje</button>
+
+        <div class="retorno">
+          <a href="index.html">&#8592; Volver al inicio</a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+</div>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/573176655858" class="whatsapp" aria-label="WhatsApp">
+  <i class="fab fa-whatsapp"></i> <span class="whatsapp-text">Escríbenos</span>
+</a>
+
+<script>
+  // Header scroll
+  const header = document.getElementById('main-header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  // Hamburger
+  const hamburger = document.getElementById('hamburger');
+  const nav = document.getElementById('main-nav');
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('open');
+    nav.classList.toggle('open');
+  });
+
+  // Submenu mobile
+  const submenuItem = document.getElementById('submenu-servicios');
+  submenuItem.querySelector('a').addEventListener('click', (e) => {
+    if (window.innerWidth <= 768) {
+      e.preventDefault();
+      submenuItem.classList.toggle('open');
+    }
+  });
+
+  // Loading state en submit
+  const form = document.querySelector('form');
+  const btnEnviar = document.getElementById('btn-enviar');
+  form.addEventListener('submit', () => {
+    btnEnviar.textContent = 'Enviando...';
+    btnEnviar.disabled = true;
+    btnEnviar.style.opacity = '0.7';
+  });
+</script>
+</body>
+</html>

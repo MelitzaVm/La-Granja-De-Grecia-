@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="Reserva.css">
+  <link rel="icon" href="Logo.ico">
+  <title>Reserva | Granja Interactiva Grecia</title>
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="main-header">
+  <div class="logo-nombre">
+    <a href="index.html"><img src="logo.png" alt="Logo Granja Grecia"></a>
+    <h1>Granja Interactiva Grecia</h1>
+  </div>
+
+  <button class="hamburger" id="hamburger" aria-label="Menú">
+    <span></span><span></span><span></span>
+  </button>
+
+  <nav id="main-nav">
+    <ul class="menu">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="Nosotros.html">Nosotros</a></li>
+      <li class="submenu" id="submenu-servicios">
+        <a href="#">Servicios &#9662;</a>
+        <ul class="dropdown">
+          <li><a href="Gastronomia.html">Gastronomía</a></li>
+          <li><a href="Atractivos.html">Atractivos</a></li>
+          <li><a href="Pasadias.html">Pasadías</a></li>
+        </ul>
+      </li>
+      <li><a href="Contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- SPLIT LAYOUT -->
+<div class="reserva-split">
+
+  <!-- IMAGEN LATERAL -->
+  <div class="reserva-imagen">
+    <img src="Imagenes/house-3658904_1280.jpg" alt="Granja Interactiva Grecia">
+    <div class="reserva-imagen-overlay">
+      <div class="gold-line"></div>
+      <h2>Tu experiencia<br>te espera</h2>
+      <p>Reserva tu lugar en la granja y vive momentos únicos rodeado de naturaleza colombiana.</p>
+    </div>
+  </div>
+
+  <!-- FORMULARIO -->
+  <div class="reserva-form-panel">
+    <div class="form-inner">
+      <div class="encabezado">Reservar</div>
+      <p class="sub-encabezado">Completa el formulario para asegurar tu lugar</p>
+
+      <form action="https://formsubmit.co/ your@email.com" method="POST">
+
+        <div class="datos">
+          <input type="text" name="name" id="name" placeholder="Tu nombre" required>
+          <label class="label" for="name">Nombre completo</label>
+        </div>
+
+        <div class="datos">
+          <input type="email" name="email" id="email" placeholder="Tu correo" required>
+          <label class="label" for="email">Correo electrónico</label>
+        </div>
+
+        <div class="datos">
+          <select name="select" id="select" required>
+            <option value="" disabled selected></option>
+            <option value="Escapada Natural Familiar">Pq. Escapada Natural Familiar</option>
+            <option value="Aventura Eco-Rural">Pq. Aventura Eco-Rural</option>
+            <option value="Descanso y Sabores del Campo">Pq. Descanso y Sabores del Campo</option>
+            <option value="Mini Granjeros por un Día">Ps. Mini Granjeros por un Día</option>
+            <option value="Respira Campo, Vive Tranquilo">Ps. Respira Campo, Vive Tranquilo</option>
+            <option value="Aventura Rural y Cuidado Animal">Ps. Aventura Rural y Cuidado Animal</option>
+          </select>
+          <label class="label" for="select">Selecciona tu paquete</label>
+        </div>
+
+        <div class="datos">
+          <textarea name="mensaje" id="mensaje" maxlength="200" placeholder="Información adicional"></textarea>
+          <label class="label" for="mensaje">Información adicional</label>
+        </div>
+
+        <div class="datos">
+          <input type="date" name="fecha" id="fecha" required>
+          <label class="label label-date" for="fecha">Fecha de visita</label>
+        </div>
+
+        <div class="datos">
+          <input class="pc" type="number" name="cantidad" id="cantidad" min="1" max="50" placeholder="1" required>
+          <label class="label" for="cantidad">Cantidad de personas</label>
+        </div>
+
+        <button class="submit" type="submit" id="btn-reservar">Confirmar reserva</button>
+
+        <div class="retorno">
+          <a href="Pasadias.html">&#8592; Ver paquetes</a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+</div>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/573176655858" class="whatsapp" aria-label="WhatsApp">
+  <i class="fab fa-whatsapp"></i> <span class="whatsapp-text">Escríbenos</span>
+</a>
+
+<script>
+  // Header scroll
+  const header = document.getElementById('main-header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  // Hamburger
+  const hamburger = document.getElementById('hamburger');
+  const nav = document.getElementById('main-nav');
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('open');
+    nav.classList.toggle('open');
+  });
+
+  // Submenu mobile
+  const submenuItem = document.getElementById('submenu-servicios');
+  submenuItem.querySelector('a').addEventListener('click', (e) => {
+    if (window.innerWidth <= 768) {
+      e.preventDefault();
+      submenuItem.classList.toggle('open');
+    }
+  });
+
+  // Fecha mínima = hoy
+  const fechaInput = document.getElementById('fecha');
+  fechaInput.min = new Date().toISOString().split('T')[0];
+
+  // Loading state en submit
+  const form = document.querySelector('form');
+  const btnReservar = document.getElementById('btn-reservar');
+  form.addEventListener('submit', () => {
+    btnReservar.textContent = 'Enviando...';
+    btnReservar.disabled = true;
+    btnReservar.style.opacity = '0.7';
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="Logo.ico" />
+    <link rel="stylesheet" href="Gastronomia.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Gastronomía | Granja Interactiva Grecia</title>
+  </head>
+  <body>
+
+  <!-- REDES FLOTANTE -->
+  <div class="redes-flotante">
+    <a href="https://wa.me/573176655858" target="_blank" aria-label="WhatsApp" data-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    <a href="#" aria-label="Facebook" data-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+    <a href="#" aria-label="Instagram" data-label="Instagram"><i class="fab fa-instagram"></i></a>
+    <a href="#" aria-label="YouTube" data-label="YouTube"><i class="fab fa-youtube"></i></a>
+  </div>
+
+    <header id="main-header">
+      <div class="logo-nombre">
+        <a href="index.html"><img src="logo.png" alt="Logo" /></a>
+        <h1>Granja Interactiva Grecia</h1>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+      <nav id="main-nav">
+        <ul class="menu">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="Nosotros.html">Nosotros</a></li>
+          <li class="submenu" id="submenu-servicios">
+            <a href="#">Servicios &#9662;</a>
+            <ul class="dropdown">
+              <li><a href="Gastronomia.html" class="active">Gastronomía</a></li>
+              <li><a href="Atractivos.html">Atractivos</a></li>
+              <li><a href="Pasadias.html">Pasadías</a></li>
+            </ul>
+          </li>
+          <li><a href="Contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main class="contenedor">
+      <div class="imagen-con-texto">
+        <video id="hero-gastro-video" autoplay muted playsinline>
+          <source src="Imagenes/Man_cutting_grilled_202604111138.mp4" type="video/mp4">
+        </video>
+        <h2 class="texto-superpuesto">
+          Descubre sabores unicos en nuestra granja.
+        </h2>
+      </div>
+      <script>
+        // Repetir el video automáticamente al llegar a los 5 segundos
+        const gastroVideo = document.getElementById('hero-gastro-video');
+        gastroVideo.addEventListener('timeupdate', () => {
+          if (gastroVideo.currentTime >= 5) {
+            gastroVideo.currentTime = 0;
+            gastroVideo.play();
+          }
+        });
+      </script>
+    </main>
+
+    <div class="titulo">Menu</div>
+
+    <div class="tipo">Desayunos</div>
+    <section class="tarjetas">
+      <div
+        class="tarjeta"
+        style="background-image: url(Imagenes/pexels-bread-1836411_1920.jpg)"
+      >
+        <div class="contenido">
+          <h3>Huevos al gusto</h3>
+          <h4>$10.000</h4>
+        </div>
+      </div>
+
+      <div
+        class="tarjeta"
+        style="
+          background-image: url(Imagenes/pexels-berries-1869421_1920.jpg);
+        "
+      >
+        <div class="contenido">
+          <h3>Panqueques</h3>
+          <h4>$12.000</h4>
+        </div>
+      </div>
+
+      <div
+        class="tarjeta"
+        style="
+          background-image: url(Imagenes/lizziet5-cereal-5712343_1920.jpg);
+        "
+      >
+        <div class="contenido">
+          <h3>Cereal</h3>
+          <h4>$8.000</h4>
+        </div>
+      </div>
+
+      <div
+        class="tarjeta"
+        style="background-image: url(Imagenes/heribertoaguirrefotograf-blt-7009969_1920.jpg)"
+      >
+        <div class="contenido">
+          <h3>Sandwich</h3>
+          <h4>$15.000</h4>
+        </div>
+      </div>
+    </section>
+
+    <div class="tipo">Almuerzos</div>
+    <section class="tarjetas">
+      <div class="tarjeta">
+        <div class="contenido">
+          <h3>Pechuga a la parrilla</h3>
+          <h4>$30.000</h4>
+        </div>
+      </div>
+
+      <div
+        class="tarjeta"
+        style="background-image: url(Imagenes/food-7556198_1280.jpg)"
+      >
+        <div class="contenido">
+          <h3>Estofado de carne</h3>
+          <h4>$30.000</h4>
+        </div>
+      </div>
+
+      <div
+        class="tarjeta"
+        style="background-image: url(Imagenes/gastronomy-1529736_1280.jpg)"
+      >
+        <div class="contenido">
+          <h3>Sancocho de Gallina</h3>
+          <h4>$35.000</h4>
+        </div>
+      </div>
+
+      <div
+        class="tarjeta"
+        style="background-image: url(Imagenes/grilling-2415223_1280.jpg)"
+      >
+        <div class="contenido">
+          <h3>Brochetas de carne</h3>
+          <h4>$25.000</h4>
+        </div>
+      </div>
+    </section>
+
+    <section class="tarjetas">
+      <div
+        class="tarjeta"
+        style="background-image: url(Imagenes/fish-and-chips-1203400_1280.jpg)"
+      >
+        <div class="contenido">
+          <h3>Pescado frito</h3>
+          <h4>$30.000</h4>
+        </div>
+      </div>
+
+      <div
+        class="tarjeta"
+        style="background-image: url(Imagenes/fish-soup-3054627_1280.jpg)"
+      >
+        <div class="contenido">
+          <h3>Sopa de Pescado</h3>
+          <h4>$25.000</h4>
+        </div>
+      </div>
+
+      <div
+        class="tarjeta"
+        style="background-image: url(Imagenes/food-5321841_1280.jpg)"
+      >
+        <div class="contenido">
+          <h3>Bandeja paisa</h3>
+          <h4>$30.000</h4>
+        </div>
+      </div>
+
+      <div
+        class="tarjeta"
+        style="
+          background-image: url(Imagenes/pexels-bon-appetit-2097728995-31228738.jpg);
+        "
+      >
+        <div class="contenido">
+          <h3>costillas</h3>
+          <h4>$25.000</h4>
+        </div>
+      </div>
+    </section>
+
+    <div class="tipo">Comidas Rapidas</div>
+    <section class="tarjetas">
+      <div
+        class="tarjeta"
+        style="background-image: url(Imagenes/mapricor-meal-5486525_1920.jpg)"
+      >
+        <div class="contenido">
+          <h3>chorizos</h3>
+          <h4>$15.000</h4>
+        </div>
+      </div>
+
+      <div
+        class="tarjeta"
+        style="
+          background-image: url(Imagenes/pexels-ana-iherina-294199183-13229767.jpg);
+        "
+      >
+        <div class="contenido">
+          <h3>Salchipapa</h3>
+          <h4>$20.000</h4>
+        </div>
+      </div>
+
+      <div
+        class="tarjeta"
+        style="
+          background-image: url(Imagenes/pexels-ramon-hernandez-243129494-30635919.jpg);
+        "
+      >
+        <div class="contenido">
+          <h3>perro calientes</h3>
+          <h4>$20.000</h4>
+        </div>
+      </div>
+
+      <div
+        class="tarjeta"
+        style="background-image: url(Imagenes/bohacekmarek-fast-food-6813789_1920.jpg)"
+      >
+        <div class="contenido">
+          <h3>hamburguesa</h3>
+          <h4>$25.000</h4>
+        </div>
+      </div>
+    </section>
+
+    <div class="tipo">Bebidas</div>
+    <section class="tarjetas">
+      <div
+        class="tarjeta"
+        style="background-image: url(Imagenes/michelada-4462250_1280.jpg)"
+      >
+        <div class="contenido">
+          <h3>micheladas</h3>
+          <h4>$15.000</h4>
+        </div>
+      </div>
+
+      <div
+        class="tarjeta"
+        style="background-image: url(Imagenes/rajdeepcraft-coffee-5893926_1920.jpg)"
+      >
+        <div class="contenido">
+          <h3>Granizado</h3>
+          <h4>$20.000</h4>
+        </div>
+      </div>
+
+      <div
+        class="tarjeta"
+        style="background-image: url(Imagenes/smoothie-8031132_1280.jpg)"
+      >
+        <div class="contenido">
+          <h3>Jugos Naturales</h3>
+          <h4>$10.000</h4>
+        </div>
+      </div>
+
+      <div
+        class="tarjeta"
+        style="background-image: url(Imagenes/gate74-hot-chocolate-7927138_1920.jpg)"
+      >
+        <div class="contenido">
+          <h3>malteada</h3>
+          <h4>$18.000</h4>
+        </div>
+      </div>
+    </section>
+
+    <div class="tipo">Bebidas calientes</div>
+    <section class="tarjetas">
+      <div
+        class="tarjeta"
+        style="background-image: url(Imagenes/shixugang-coffee-563797_1920.jpg)"
+      >
+        <div class="contenido">
+          <h3>cafe</h3>
+          <h4>$2.000</h4>
+        </div>
+      </div>
+
+      <div
+        class="tarjeta"
+        style="background-image: url(Imagenes/errordistrict666-coffee-5495609_1920.jpg)"
+      >
+        <div class="contenido">
+          <h3>Capuchino</h3>
+          <h4>$10.000</h4>
+        </div>
+      </div>
+
+      <div
+        class="tarjeta"
+        style="background-image: url(Imagenes/hot-chocolate-5828239_1280.jpg)"
+      >
+        <div class="contenido">
+          <h3>chocolate</h3>
+          <h4>$8.000</h4>
+        </div>
+      </div>
+
+      <div
+        class="tarjeta"
+        style="background-image: url(Imagenes/tea-1869721_1280.jpg)"
+      >
+        <div class="contenido">
+          <h3>aromatica</h3>
+          <h4>$5.000</h4>
+        </div>
+      </div>
+    </section>
+
+    <div class="tipo">Postres</div>
+    <section class="tarjetas">
+      <div
+        class="tarjeta"
+        style="background-image: url(Imagenes/einladung_zum_essen-dessert-1786311_1920.jpg)"
+      >
+        <div class="contenido">
+          <h3>helados</h3>
+          <h4>$10.000</h4>
+        </div>
+      </div>
+
+      <div
+        class="tarjeta"
+        style="
+          background-image: url(Imagenes/strawberry-dessert-2191973_1280.jpg);
+        "
+      >
+        <div class="contenido">
+          <h3>postre de vaso</h3>
+          <h4>$8.000</h4>
+        </div>
+      </div>
+
+      <div
+        class="tarjeta"
+        style="background-image: url(Imagenes/einladung_zum_essen-apple-pie-5479993_1920.jpg)"
+      >
+        <div class="contenido">
+          <h3>Pie</h3>
+          <h4>$8.000</h4>
+        </div>
+      </div>
+
+      <div
+        class="tarjeta"
+        style="background-image: url(Imagenes/lemon-cake-8274419_1280.jpg)"
+      >
+        <div class="contenido">
+          <h3>tarta de naranja</h3>
+          <h4>$9.000</h4>
+        </div>
+      </div>
+    </section>
+
+
+  <!-- WHATSAPP -->
+  <a href="https://wa.me/573176655858" class="whatsapp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i> <span class="whatsapp-text">Escríbenos</span></a>
+
+  <footer class="pie">
+    <div class="pie-grid">
+      <div class="pie-brand">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
+          <img src="logo.png" alt="Logo" style="height:44px;filter:brightness(0) invert(1) opacity(0.8);">
+          <span style="font-family:'Playfair Display',serif;color:#f5f0e8;font-size:1rem;">Granja Grecia</span>
+        </div>
+        <p>Una granja interactiva en el corazón de Colombia, donde la naturaleza y los sabores campesinos se unen.</p>
+      </div>
+      <div class="pie-col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="Nosotros.html">Nosotros</a></li>
+          <li><a href="Gastronomia.html">Gastronomía</a></li>
+          <li><a href="Atractivos.html">Atractivos</a></li>
+          <li><a href="Pasadias.html">Pasadías</a></li>
+          <li><a href="Contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="pie-col">
+        <h4>Contáctanos</h4>
+        <p>📞 +57 317 665 5858</p>
+        <p>📍 Colombia</p>
+        <p>🕐 Sáb–Dom: 9:00 am – 5:00 pm</p>
+        <br>
+        <a href="Reserva.html" class="btn">Reservar ahora</a>
+      </div>
+    </div>
+    <div class="pie-bottom">&copy; 2025 Granja Interactiva Grecia &mdash; Todos los derechos reservados</div>
+  </footer>
+
+  <script>
+    const header = document.getElementById('main-header');
+    window.addEventListener('scroll', () => { header.classList.toggle('scrolled', window.scrollY > 40); });
+    const hamburger = document.getElementById('hamburger');
+    const nav = document.getElementById('main-nav');
+    hamburger.addEventListener('click', () => { hamburger.classList.toggle('open'); nav.classList.toggle('open'); });
+  </script>
+  </body>
+</html>
